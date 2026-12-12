@@ -1,0 +1,436 @@
+/* =========================================================
+   HUNITO – estilos (identidad Caral: crema, arena, tierra, oliva)
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@500;600;700&display=swap');
+
+:root {
+    --crema: #F8F5EE;
+    --arena: #EBE5D3;
+    --arena-osc: #E3DBC3;
+    --lateral: #EDE4D0;
+    --tierra: #C55B3E;
+    --tierra-osc: #B04E33;
+    --oliva: #67784A;
+    --cafe: #3A2E2A;
+    --cafe-suave: #8A7F72;
+    --borde: #E6DFC8;
+    --serif: 'Fraunces', Georgia, serif;
+}
+
+/* ===== Base ===== */
+html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
+    background-color: var(--crema) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    color: var(--cafe);
+}
+button, input, textarea { font-family: 'DM Sans', sans-serif !important; }
+
+[data-testid="stHeader"] { background: transparent !important; }
+[data-testid="stDecoration"], #MainMenu, footer,
+.stAppDeployButton, [data-testid="stAppDeployButton"] { display: none !important; }
+
+.block-container { padding-top: 2rem !important; padding-bottom: 9rem !important; max-width: 860px; }
+
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {
+    color: var(--cafe-suave) !important; text-align: center; font-size: 12px;
+}
+
+/* ===== Botones (base) ===== */
+button[kind="primary"], button[kind="primaryFormSubmit"],
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primaryFormSubmit"] {
+    background-color: var(--tierra) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 30px !important;
+    padding: 12px 20px !important;
+    font-weight: 700 !important;
+    box-shadow: 0 6px 18px rgba(197, 91, 62, 0.28) !important;
+}
+button[kind="primary"]:hover, button[kind="primaryFormSubmit"]:hover,
+[data-testid="stBaseButton-primary"]:hover, [data-testid="stBaseButton-primaryFormSubmit"]:hover {
+    background-color: var(--tierra-osc) !important;
+}
+button[kind="primary"] *, button[kind="primaryFormSubmit"] *,
+[data-testid="stBaseButton-primary"] *, [data-testid="stBaseButton-primaryFormSubmit"] * {
+    color: #FFFFFF !important;
+}
+
+button[kind="secondary"], [data-testid="stBaseButton-secondary"] {
+    background-color: #FFFFFF !important;
+    color: var(--cafe) !important;
+    border: 1px solid var(--borde) !important;
+    border-radius: 18px !important;
+    font-weight: 600 !important;
+}
+button[kind="secondary"] p, [data-testid="stBaseButton-secondary"] p { color: var(--cafe) !important; }
+button[kind="secondary"]:hover, [data-testid="stBaseButton-secondary"]:hover {
+    border-color: var(--tierra) !important;
+}
+
+/* Botón "Volver" */
+.st-key-volver button {
+    background: transparent !important; border: none !important; box-shadow: none !important;
+}
+.st-key-volver button p { color: var(--oliva) !important; font-size: 14px; }
+
+/* ===== Pantalla de bienvenida ===== */
+.welcome-card {
+    background: linear-gradient(135deg, #F0E8D5 0%, #EBE5D3 60%, #E3E8D6 100%);
+    border: 1px solid var(--borde);
+    border-radius: 28px;
+    padding: 44px 30px;
+    margin: 30px 0 28px 0;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(58, 46, 42, 0.07);
+}
+.welcome-logo {
+    background-color: var(--tierra);
+    width: 68px; height: 68px;
+    border-radius: 20px;
+    margin: 0 auto 20px auto;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 10px 24px rgba(197, 91, 62, 0.35);
+}
+.welcome-logo svg { width: 34px; height: 34px; }
+.welcome-card h1 {
+    color: var(--cafe) !important;
+    font-family: var(--serif) !important;
+    font-size: 36px !important;
+    font-weight: 600 !important;
+    margin: 0 !important; padding: 0 !important;
+}
+.welcome-card p {
+    color: var(--oliva) !important;
+    font-size: 17px !important;
+    font-weight: 600 !important;
+    margin-top: 10px !important;
+}
+.welcome-question {
+    color: var(--cafe) !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    text-align: center;
+    margin-bottom: 12px !important;
+}
+[data-testid="stTextInput"] input {
+    background-color: #FFFFFF !important;
+    color: var(--cafe) !important;
+    border: 1px solid var(--borde) !important;
+    border-radius: 30px !important;
+    padding: 14px 20px !important;
+    text-align: center;
+}
+[data-testid="stForm"] { border: none !important; padding: 0 !important; background: transparent !important; }
+
+/* ===== Sidebar ===== */
+[data-testid="stSidebar"] {
+    background-color: var(--lateral) !important;
+    border-right: none !important;
+}
+[data-testid="stSidebar"] > div:first-child { background: transparent !important; }
+[data-testid="stSidebarUserContent"] { padding-top: 1.2rem; }
+
+.sb-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 26px; }
+.sb-logo {
+    width: 48px; height: 48px; border-radius: 15px;
+    background: var(--tierra);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 18px rgba(197, 91, 62, 0.3);
+}
+.sb-nombre { font-family: var(--serif); font-size: 27px; font-weight: 600; color: var(--cafe); line-height: 1; }
+.sb-sub { font-size: 11px; letter-spacing: 0.14em; color: var(--cafe-suave); font-weight: 600; margin-top: 4px; }
+.sidebar-label {
+    font-size: 11px !important; letter-spacing: 0.14em; color: var(--cafe-suave) !important;
+    font-weight: 700 !important; margin: 28px 0 8px 4px !important;
+}
+
+/* Botón para abrir el sidebar (cuando está colapsado) */
+[data-testid="stExpandSidebarButton"], [data-testid="stSidebarCollapsedControl"] button {
+    background: #FFFFFF !important;
+    border: 1px solid var(--borde) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 14px rgba(58, 46, 42, 0.12) !important;
+    color: var(--tierra) !important;
+}
+[data-testid="stExpandSidebarButton"] *, [data-testid="stSidebarCollapsedControl"] button * {
+    color: var(--tierra) !important;
+}
+[data-testid="stSidebarCollapseButton"] button, [data-testid="stSidebarCollapseButton"] button * {
+    color: var(--cafe-suave) !important;
+}
+
+/* Nueva conversación (primario) */
+.st-key-nav_nueva button { justify-content: flex-start !important; padding: 14px 18px !important; margin-bottom: 8px; }
+.st-key-nav_nueva button > div { justify-content: flex-start !important; }
+
+/* Items de navegación (planos) */
+.st-key-nav_conv button, .st-key-nav_rec button, .st-key-nav_salir button {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    justify-content: flex-start !important;
+    padding: 12px 14px !important;
+    border-radius: 14px !important;
+}
+.st-key-nav_conv button > div, .st-key-nav_rec button > div, .st-key-nav_salir button > div {
+    justify-content: flex-start !important;
+}
+.st-key-nav_conv button p, .st-key-nav_rec button p { color: var(--cafe) !important; font-weight: 600; }
+.st-key-nav_conv button:hover, .st-key-nav_rec button:hover { background: rgba(255, 255, 255, 0.55) !important; }
+.st-key-nav_salir button p { color: var(--cafe-suave) !important; font-size: 13px; }
+
+/* Selector Docente / Estudiante */
+[data-testid="stButtonGroup"] {
+    background: var(--crema);
+    border: 1px solid var(--borde);
+    border-radius: 30px;
+    padding: 5px;
+    width: 100%;
+    display: flex;
+    gap: 4px;
+}
+[data-testid="stButtonGroup"] button {
+    flex: 1;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 26px !important;
+    box-shadow: none !important;
+    padding: 9px 6px !important;
+}
+[data-testid="stButtonGroup"] button p { color: var(--cafe) !important; font-weight: 700 !important; font-size: 14px; }
+[data-testid="stButtonGroup"] button[kind="segmented_controlActive"],
+[data-testid="stButtonGroup"] button[data-testid="stBaseButton-segmented_controlActive"] {
+    background: var(--oliva) !important;
+}
+[data-testid="stButtonGroup"] button[kind="segmented_controlActive"] p,
+[data-testid="stButtonGroup"] button[data-testid="stBaseButton-segmented_controlActive"] p {
+    color: #FFFFFF !important;
+}
+
+/* Tarjeta del usuario */
+.sb-espacio { height: 24vh; }
+.sb-user {
+    display: flex; align-items: center; gap: 12px;
+    background: var(--crema);
+    border: 1px solid var(--borde);
+    border-radius: 18px;
+    padding: 12px 14px;
+    margin-bottom: 4px;
+}
+.sb-avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: #D8C7A0; color: #6B5A3A;
+    font-weight: 700; font-size: 15px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+}
+.sb-user-nombre { font-weight: 700; color: var(--cafe); font-size: 15px; line-height: 1.2; }
+.sb-user-modo { font-size: 13px; color: var(--cafe-suave); }
+
+/* ===== Banner ===== */
+.banner-bienvenida {
+    background: linear-gradient(120deg, #F1E9D6 0%, #EBE5D3 55%, #E4E9D7 100%);
+    border: 1px solid var(--borde);
+    border-radius: 26px;
+    padding: 32px 190px 32px 32px;
+    margin-bottom: 26px;
+    position: relative;
+    overflow: hidden;
+    min-height: 175px;
+    box-shadow: 0 10px 34px rgba(58, 46, 42, 0.06);
+}
+.banner-img {
+    position: absolute; right: 15px; bottom: 0;
+    height: 105%; max-height: 215px; width: auto;
+    pointer-events: none;
+}
+.banner-tag {
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 1px solid var(--borde);
+    color: var(--oliva);
+    padding: 5px 13px;
+    border-radius: 15px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 14px;
+}
+.banner-bienvenida h1 {
+    color: var(--cafe) !important;
+    font-family: var(--serif) !important;
+    font-size: 38px !important;
+    font-weight: 600 !important;
+    line-height: 1.15 !important;
+    margin: 0 !important; padding: 0 !important;
+}
+.banner-subtitulo {
+    color: var(--cafe-suave) !important;
+    font-size: 16px !important;
+    margin-top: 10px !important;
+    font-weight: 500 !important;
+}
+@media (max-width: 640px) {
+    .banner-bienvenida { padding: 24px 120px 24px 22px; min-height: 150px; }
+    .banner-img { right: 4px; max-height: 150px; }
+    .banner-bienvenida h1 { font-size: 24px !important; }
+    .banner-subtitulo { font-size: 13px !important; }
+}
+
+/* ===== Títulos de vistas ===== */
+.vista-titulo { font-family: var(--serif); font-size: 32px; font-weight: 600; color: var(--cafe); margin-bottom: 4px; }
+.vista-sub { color: var(--cafe-suave); margin-bottom: 24px; }
+.seccion-titulo {
+    font-size: 11px !important; letter-spacing: 0.14em; font-weight: 700 !important;
+    color: var(--cafe-suave) !important; margin: 26px 0 10px 4px !important;
+}
+.vacio {
+    background: #FFFDF8; border: 1px dashed var(--arena-osc); border-radius: 20px;
+    padding: 40px 20px; text-align: center; color: var(--cafe-suave); line-height: 1.7;
+}
+
+/* ===== Tarjetas (sugerencias, recursos, conversaciones) ===== */
+[class*="st-key-sug_"] button, [class*="st-key-rec_"] button, [class*="st-key-abrir_"] button {
+    background: #FFFDF8 !important;
+    border: 1px solid var(--borde) !important;
+    border-radius: 22px !important;
+    padding: 18px 18px !important;
+    min-height: 96px;
+    height: auto !important;
+    align-items: flex-start !important;
+    box-shadow: 0 2px 10px rgba(58, 46, 42, 0.04) !important;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+[class*="st-key-sug_"] button > div, [class*="st-key-rec_"] button > div, [class*="st-key-abrir_"] button > div {
+    justify-content: flex-start !important; text-align: left !important;
+}
+[class*="st-key-sug_"] button p, [class*="st-key-rec_"] button p, [class*="st-key-abrir_"] button p {
+    white-space: pre-line !important;
+    text-align: left !important;
+    color: var(--cafe-suave) !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.55 !important;
+}
+[class*="st-key-sug_"] button p strong, [class*="st-key-rec_"] button p strong, [class*="st-key-abrir_"] button p strong {
+    color: var(--cafe) !important; font-size: 15px; font-weight: 700;
+}
+[class*="st-key-sug_"] button:hover, [class*="st-key-rec_"] button:hover, [class*="st-key-abrir_"] button:hover {
+    border-color: var(--tierra) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(58, 46, 42, 0.09) !important;
+}
+[class*="st-key-borrar_"] button { border-radius: 14px !important; min-height: 44px; }
+
+/* ===== Burbujas del chat ===== */
+[data-testid="stChatMessage"] {
+    background-color: var(--arena) !important;
+    border-radius: 22px;
+    padding: 16px 22px;
+    border: none !important;
+    box-shadow: none !important;
+    margin-bottom: 14px;
+    gap: 14px;
+}
+[data-testid="stChatMessage"]:has(.msg-user) {
+    background-color: #FFFFFF !important;
+    border: 1px solid var(--borde) !important;
+    flex-direction: row-reverse;
+    width: fit-content;
+    max-width: 88%;
+    margin-left: auto;
+}
+[data-testid="stElementContainer"]:has(.msg-user), [data-testid="element-container"]:has(.msg-user) {
+    display: none !important;
+}
+[data-testid^="stChatMessageAvatar"] {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: #FFFFFF !important;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(58, 46, 42, 0.12);
+}
+[data-testid^="stChatMessageAvatar"] img { object-fit: cover; }
+
+/* Texto dentro de las burbujas */
+[data-testid="stChatMessage"] p, [data-testid="stChatMessage"] li,
+[data-testid="stChatMessage"] span, [data-testid="stChatMessage"] strong,
+[data-testid="stChatMessage"] em, [data-testid="stChatMessage"] td { color: var(--cafe) !important; }
+[data-testid="stChatMessage"] p, [data-testid="stChatMessage"] li { font-size: 15px; line-height: 1.7; }
+.hora { font-size: 11px !important; letter-spacing: 0.1em; color: var(--cafe-suave) !important; font-weight: 700; }
+
+[data-testid="stChatMessage"] h1, [data-testid="stChatMessage"] h2,
+[data-testid="stChatMessage"] h3, [data-testid="stChatMessage"] h4 {
+    color: var(--cafe) !important;
+    font-family: var(--serif) !important;
+    font-weight: 600 !important;
+    padding: 0.4rem 0 0.2rem 0 !important;
+}
+[data-testid="stChatMessage"] h1 { font-size: 1.5rem !important; }
+[data-testid="stChatMessage"] h2 { font-size: 1.3rem !important; }
+[data-testid="stChatMessage"] h3 { font-size: 1.15rem !important; }
+[data-testid="stChatMessage"] hr { border-color: rgba(58, 46, 42, 0.15) !important; }
+[data-testid="stChatMessage"] code { color: var(--tierra-osc) !important; background: rgba(255,255,255,.6) !important; }
+
+/* Tablas dentro de las burbujas */
+[data-testid="stChatMessage"] table {
+    border-collapse: collapse; width: 100%; background: #FFFDF8;
+    border-radius: 12px; font-size: 14px;
+}
+[data-testid="stChatMessage"] th {
+    background: var(--arena-osc) !important; color: var(--cafe) !important;
+    text-align: left; padding: 8px 12px; border: 1px solid var(--borde) !important;
+}
+[data-testid="stChatMessage"] td { padding: 8px 12px; border: 1px solid var(--borde) !important; }
+
+/* ===== Barra inferior + input del chat (sin barra negra) ===== */
+[data-testid="stBottom"], [data-testid="stBottom"] > div,
+[data-testid="stBottomBlockContainer"], .stChatFloatingInputContainer {
+    background: var(--crema) !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+[data-testid="stChatInput"] {
+    background: #FFFFFF !important;
+    border: 1px solid var(--borde) !important;
+    border-radius: 32px !important;
+    box-shadow: 0 8px 28px rgba(58, 46, 42, 0.09) !important;
+    padding: 4px 6px;
+}
+[data-testid="stChatInput"] > div, [data-testid="stChatInput"] div[data-baseweb] {
+    background: transparent !important; border: none !important; box-shadow: none !important;
+}
+[data-testid="stChatInput"] textarea {
+    background: transparent !important;
+    color: var(--cafe) !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 12px 18px !important;
+}
+[data-testid="stChatInput"] textarea::placeholder { color: #A39888 !important; }
+[data-testid="stChatInput"] button {
+    background-color: var(--tierra) !important;
+    border-radius: 50% !important;
+    width: 42px !important; height: 42px !important;
+    border: none !important;
+}
+[data-testid="stChatInput"] button svg { fill: #FFFFFF !important; color: #FFFFFF !important; }
+
+/* ===== Tarjeta de voz ===== */
+.st-key-voz {
+    background: #FFFFFF;
+    border: 1px solid var(--borde);
+    border-radius: 22px;
+    padding: 18px 20px;
+    margin-top: 20px;
+}
+.voz-titulo { font-weight: 700; color: var(--cafe); font-size: 16px; }
+.voz-sub { color: var(--cafe-suave); font-size: 13px; margin: 4px 0 12px 0; line-height: 1.5; }
+[data-testid="stAudioInput"] {
+    background: var(--crema) !important;
+    border: 1px solid var(--borde) !important;
+    border-radius: 30px !important;
+}
+[data-testid="stAudioInput"] * { color: var(--cafe) !important; }
+
+/* Audio de las respuestas */
+[data-testid="stAudio"] audio { border-radius: 30px; width: 100%; }

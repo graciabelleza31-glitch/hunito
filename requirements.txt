@@ -1,0 +1,5 @@
+streamlit>=1.46
+openai>=1.50
+gTTS>=2.5
+edge-tts>=6.1
+tzdata
